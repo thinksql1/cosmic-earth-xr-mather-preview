@@ -1,0 +1,1 @@
+[NPS/Michael Quinn, Desert View Watchtower, May 7, 2017](https://npgallery.nps.gov/AssetDetail/e9a4c1fb-ff4b-468b-a16d-97a51939132e), public domain. Astronomical calculations use Astronomy Engine (MIT). No Google imagery or APIs. The photographed lighting is fixed; sky positions use the selected time. North can be calibrated manually.

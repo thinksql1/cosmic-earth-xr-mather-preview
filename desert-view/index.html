@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; connect-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:"
+    />
+    <title>Desert View | Cosmic Earth XR</title>
+    <link rel="icon" href="data:," />
+    <style>
+      body {
+        margin: 0;
+        background: #09172b;
+        color: #f8f0d9;
+        font: 15px system-ui;
+      }
+      canvas {
+        width: 100%;
+        height: 55vh;
+        display: block;
+        cursor: grab;
+        touch-action: none;
+      }
+      article {
+        max-width: 980px;
+        margin: auto;
+        padding: 16px;
+      }
+      h1 {
+        font: 30px Georgia;
+        margin: 0 0 8px;
+      }
+      p {
+        color: #acd6e2;
+        margin: 8px 0;
+      }
+      button,
+      input {
+        border: 1px solid #7693aa;
+        border-radius: 10px;
+        color: inherit;
+        background: #172e45;
+        padding: 10px;
+        font: inherit;
+        color-scheme: dark;
+      }
+      button {
+        cursor: pointer;
+      }
+      button:hover {
+        background: #295375;
+      }
+      #results {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 18px;
+        margin-top: 12px;
+        font-variant-numeric: tabular-nums;
+      }
+      #vr button {
+        position: static !important;
+        width: auto !important;
+        opacity: 1 !important;
+      }
+      #error {
+        color: salmon;
+      }
+    </style>
+    <script type="module" crossorigin src="./assets/index-CYU0I8YY.js"></script>
+  </head>
+  <body>
+    <canvas
+      tabindex="0"
+      aria-label="Artificial direction grid, drag to look"
+    ></canvas>
+    <article>
+      <nav>
+        <a style="color: #ffe5ad" href="?photo">Desert View · NPS panorama</a>
+        &nbsp; / &nbsp;
+        <a style="color: #acd6e2" href="./">Detroit · artificial grid</a>
+      </nav>
+      <h1>Detroit RiverWalk · Cosmic Calibration</h1>
+      <p id="source">
+        Artificial grid — not Street View. Simulated sky only. No capture date
+        or terrestrial depth.
+      </p>
+      <div hidden id="calibrate">
+        <button id="align">Set view center as north</button>
+        <span id="bearing"
+          >Unverified bearing · aim at a known north reference before
+          aligning.</span
+        >
+      </div>
+      <label
+        ><span id="zone">Detroit local time</span>
+        <input
+          type="datetime-local"
+          min="2000-01-01T00:00"
+          max="2100-12-31T23:59"
+          required
+      /></label>
+      <button id="set">Set time</button> <button id="now">Now</button>
+      <button id="north">North</button> <span id="vr"></span>
+      <div id="error" role="alert"></div>
+      <p id="clock"></p>
+      <div id="results"></div>
+      <p>
+        Drag to turn · Select a body to face its direction · Markers enlarged,
+        including below the horizon.
+      </p>
+      <p>
+        VR: stand still, face level. Photo starts at selected heading; grid
+        starts north. Right trigger +1 hour, left −1 hour. System exit.
+      </p>
+      <small
+        >42.329586° N · 83.039530° W · 180 m MSL assumed · Airless topocentric ·
+        America/Detroit</small
+      ><output></output>
+    </article>
+  </body>
+</html>
