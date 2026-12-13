@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mather Point · Cosmic Earth</title>
+    <link rel="icon" href="data:," />
+    <script type="module" crossorigin src="/cosmic-earth-xr-mather-preview/assets/index-QbZtkJc_.js"></script>
+    <link rel="stylesheet" crossorigin href="/cosmic-earth-xr-mather-preview/assets/index-Da_QUgIr.css">
+  </head>
+  <body>
+    <canvas
+      aria-label="Mather Point — drag to look around or use arrow keys"
+      tabindex="0"
+    ></canvas>
+    <header>
+      <div class="brand">
+        <svg
+          width="35"
+          height="35"
+          viewBox="0 0 40 40"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.6"
+        >
+          <circle cx="20" cy="20" r="13" />
+          <ellipse
+            cx="20"
+            cy="20"
+            rx="20"
+            ry="5"
+            transform="rotate(-32 20 20)"
+          />
+          <circle cx="31" cy="6" r="2" fill="currentColor" />
+        </svg>
+        Cosmic Earth
+      </div>
+      <button id="north" aria-label="Face true north">
+        <span>↑</span><b>000° N</b>
+      </button>
+      <div id="entry"></div>
+    </header>
+    <main>
+      <p>Grand Canyon &nbsp; / &nbsp; South Rim</p>
+      <h1>Mather Point</h1>
+      <div class="meta">
+        36.0617° N &nbsp; 112.1077° W &nbsp; · &nbsp; 2,162 m
+      </div>
+    </main>
+    <footer>
+      <div id="message" role="status">Tracing the horizon…</div>
+      <section hidden>
+        <div class="time">
+          21 Jun 2026 &nbsp; · &nbsp; <time></time> &nbsp; MST
+        </div>
+        <div class="bar">
+          <button data-sky="0">
+            <svg viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="5" />
+              <path
+                d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"
+              />
+            </svg>
+            Day
+          </button>
+          <button data-sky="1">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M6 15a6 6 0 1 1 12 0M2 15h20M5 19h14M12 2v3M2 7l2 2M22 7l-2 2"
+              />
+            </svg>
+            Twilight
+          </button>
+          <button data-sky="2">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M10 3l2.2 7 6.8 2-6.8 2L10 21l-2-7-7-2 7-2zM19 1v6m-3-3h6m-2 12v6m-3-3h6"
+              />
+            </svg>
+            Stars
+          </button>
+          <button id="play" aria-label="Play sunset">▶</button>
+        </div>
+        <div id="guide">
+          Drag to look around &nbsp; · &nbsp; Play a 45-second sunset
+        </div>
+      </section>
+    </footer>
+    <details>
+      <summary>About this view</summary>
+      <aside>
+        USGS 3DEP terrain, resampled and shaded. The ledge and trees are artist
+        interpretations. Star positions are approximate; atmospheric light and
+        galactic haze are illustrative. Not for navigation. <br /><br />Star map
+        adapted from HYG 4.1, David Nash / Astronexus (filtered and repacked).
+        Star data and map: CC BY-SA 4.0.<br />github.com/astronexus/HYG-Database<br />creativecommons.org/licenses/by-sa/4.0/
+        <br /><br />In VR, face forward at entry for geographic north. Stand in
+        place. Right trigger cycles the sky; left plays or pauses. Use system
+        exit if uncomfortable.<br /><br /><span id="record"></span>
+      </aside>
+    </details>
+  </body>
+</html>
